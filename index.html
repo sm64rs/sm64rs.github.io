@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SM64Rust: Super Mario 64 gameplay in Rust, tested frame by frame</title>
+<meta name="description" content="SM64Rust rewrites Super Mario 64 (SM64) gameplay in readable Rust and checks every piece against the original, frame by frame. Open Rust test tools, a replay challenge for speedrunners and TAS makers, and ways to help without programming.">
+<link rel="canonical" href="https://sm64rs.github.io/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="SM64Rust">
+<meta property="og:url" content="https://sm64rs.github.io/">
+<meta property="og:title" content="SM64Rust: Super Mario 64 gameplay in Rust, tested frame by frame">
+<meta property="og:description" content="Rewriting Super Mario 64 gameplay in Rust, one piece at a time, and proving each piece behaves exactly like the original.">
+<meta property="og:image" content="https://sm64rs.github.io/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Mario's height over a run in Bob-omb Battlefield: the C and Rust builds trace the same line on every frame.">
+<meta name="twitter:card" content="summary_large_image">
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f8f6ef;color:#162747;font:18px/1.6 system-ui,sans-serif}
+main,header,footer{width:min(920px,90%);margin:auto}header,footer{padding:24px 0;display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;align-items:center}
+header{border-bottom:1px solid #b4babd}b.logo{font-size:24px;letter-spacing:-1px}.logo span{color:#b23716}
+h1{font-size:clamp(36px,5vw,60px);line-height:1.05;letter-spacing:-.05em;margin:48px 0 18px}
+.kicker{font:700 12px/1.5 ui-monospace,monospace;letter-spacing:.09em;text-transform:uppercase;color:#a63b1c;margin:40px 0 0}
+p{max-width:62ch}a{color:inherit;text-underline-offset:5px}
+.buttons{display:flex;gap:14px;flex-wrap:wrap;margin:26px 0 34px}.button{background:#b63a16;color:#fff;padding:12px 20px;border-radius:6px;font-weight:700;text-decoration:none}.button.alt{background:#142745}
+figure{margin:0 0 30px;background:#fff;border:1px solid #d6dbe0;border-radius:12px;padding:14px}figure img{width:100%;height:auto;display:block}figcaption{font-size:15px;color:#4a5568;margin-top:8px}
+ul{padding-left:20px}li{margin:6px 0}footer{border-top:1px solid #b4babd;font-size:14px;margin-top:30px}
+a:focus-visible{outline:3px solid #ea873c;outline-offset:4px}
+</style>
+</head>
+<body>
+<header><b class="logo">SM64<span>Rust</span></b><a href="https://github.com/sm64rs/sm64rust-community">GitHub</a></header>
+<main>
+<p class="kicker">Independent learning project</p>
+<h1>Super Mario 64 gameplay, rewritten in Rust and checked frame by frame.</h1>
+<p>SM64Rust translates Super Mario 64 gameplay into readable Rust, one small piece at a time. Each piece has to behave exactly like the original, including the strange parts, because one frame can change a route.</p>
+<div class="buttons"><a class="button" href="https://sm64rs.github.io/sm64rust-community/">Visit the workshop</a><a class="button alt" href="https://github.com/sm64rs/sm64rust-community">See it on GitHub</a></div>
+<figure><img src="bob-height.svg" alt="Mario's height over frames 240 to 719 of a run in Bob-omb Battlefield. The C build and the build with Rust in it trace the same line on all 720 frames. The same run with one input changed at frame 300 departs from frame 300 on." width="760" height="330"><figcaption>A 720-frame run in Bob-omb Battlefield. C and Rust matched on every frame; the second line is a control with one button press changed.</figcaption></figure>
+<h2>Ways to help</h2>
+<ul>
+<li><a href="https://github.com/sm64rs/sm64rust-community/issues/new?template=weird-trick.md">Tell us a weird Mario 64 trick</a>, in plain words. No programming needed.</li>
+<li><a href="https://github.com/sm64rs/sm64rust-community/blob/main/docs/replay-challenge.md">Send a replay</a> of a tricky moment, and we report the first frame where C and Rust differ.</li>
+<li>Improve our open Rust test tools, <a href="https://github.com/sm64rs/sm64rust-community/blob/main/tools/README.md">tracediff and plant</a>, or try the five-minute lab.</li>
+</ul>
+<h2>Why</h2>
+<p>To learn: Rust, AI-assisted development and review, and running a project in the open, applied to a game almost thirty years old. The engine is private for now; finished modules will be released as a separate, clean copy of their code.</p>
+</main>
+<footer><span>Independent, non-commercial, unaffiliated with Nintendo. No ROMs, assets or game data are distributed. If the rights holders ask us to take something down, we will.</span></footer>
+</body>
+</html>
